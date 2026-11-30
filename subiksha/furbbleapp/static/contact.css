@@ -1,0 +1,64 @@
+body
+{
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    color: white;
+}
+header{
+    background-color: beige;
+    padding: 20px;
+    width: 40%;
+    position: fixed;
+    top:0%;
+    right:0%;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+header a {
+    color: rgb(14, 14, 14);
+    font-family: "Times New Roman";
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.call 
+{
+  
+  margin: auto;
+  padding: 32px 25px;
+  border-radius: 25px;
+ 
+}
+ .call h1 
+{
+  color: #110f10;
+  font-family:'Times New Roman', Times, serif;
+  font-size: 60px;
+  margin: 20px 0 20px;
+}
+.call h3 
+{
+  color: #0fbcdf;
+  font-size: 30px;
+  margin: 15px 0 10px;
+}
+.call p 
+{
+  font-size: 25px;
+  line-height: 2.00;
+}
+footer {
+    background-color: beige;
+    color: #7009d0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0%;
+}
