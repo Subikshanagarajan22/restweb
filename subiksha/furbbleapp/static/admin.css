@@ -3,12 +3,12 @@ body
     margin: 0;
     background-image: url(Background.jpg);
     background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    background-position: center;  
 
 }
 
-header{
+header
+{
     background-color: beige;
     padding: 20px;
     width: 40%;
@@ -20,26 +20,30 @@ header{
     justify-content: space-around;
 }
 
-header a {
+header a 
+{
     color: rgb(14, 14, 14);
     font-family: "Times New Roman";
     font-size: 20px;
     font-weight: bold;
 }
-h1{
+h1
+{
     color: black;
     font-size: 80px;
 }
 
-.Admin {
+.Admin 
+{
   display: flex;
   flex-wrap: direction:row;
   gap: 26px;
   justify-content: center;
-  margin: 32px auto 0;
-  max-width: 1318px;
+  margin: 32px;
+  
 }
-.Admin1 {
+.Admin1 
+{
   background: rgba(197, 186, 192, 0.96);
   color: #1f1d24;
   width: 280px;
@@ -47,17 +51,16 @@ h1{
   border: 2px solid rgb(225, 213, 225);
   border-radius: 18px;
   text-align: center;
-  box-shadow: 0 14px 26px rgba(0, 0, 0, 0.32);
-  transition: transform 180ms ease, box-shadow 180ms ease;
-
+ 
 
 }
 .Admin1 img
 {
     width:100%;
-    height:170px;
+    height:250px;
 }
-footer {
+footer 
+{
     background-color: beige;
     color: #7009d0;
     text-align: center;

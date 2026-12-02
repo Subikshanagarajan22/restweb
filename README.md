@@ -69,19 +69,19 @@ restaurant.html
 
 restaurant.css
 
-body {
+body
+{
     margin: 0;
     background-image: url("background.jpg");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
-
     font-family: Arial, sans-serif;
     color: white;
 }
 
 
-header{
+header
+{
     background-color: beige;
     padding: 20px;
     width: 40%;
@@ -93,7 +93,8 @@ header{
     justify-content: space-around;
 }
 
-header a {
+header a 
+{
     color: rgb(14, 14, 14);
     font-family: "Times New Roman";
     font-size: 20px;
@@ -101,12 +102,14 @@ header a {
 }
 
 
-.hotel {
+.hotel
+{
     padding: 20px;
 }
 
 
-h1 {
+h1 
+{
     font-size: 80px;
     color: rgb(20, 20, 1);
     margin: 0;
@@ -114,14 +117,16 @@ h1 {
 }
 
 
-h2 {
+h2 
+{
     font-size: 35px;
     margin-top: 0;
     margin-bottom: 25px;
 }
 
 
-.quote {
+.quote 
+{
     text-align: center;
     font-size: 28px;
     font-style: italic;
@@ -129,27 +134,31 @@ h2 {
 }
 
 
-.about {
+.about 
+{
     text-align: center;
     font-size: 26px;
     margin: 32px;
 }
 
 
-.images {
+.images 
+{
     display: flex;
     justify-content: center;
     gap: 100px;
 }
 
-.images img {
+.images img 
+{
     width: 50%;
     height: 300px;
-    object-fit: cover;
+    
 }
 
 
-footer {
+footer 
+{
     background-color: beige;
     color: #7009d0;
     text-align: center;
@@ -200,11 +209,11 @@ body
     background-image: url(Background.jpg);
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
-
+   
 }
 
-header{
+header
+{
     background-color: beige;
     padding: 20px;
     width: 40%;
@@ -216,26 +225,30 @@ header{
     justify-content: space-around;
 }
 
-header a {
+header a 
+{
     color: rgb(14, 14, 14);
     font-family: "Times New Roman";
     font-size: 20px;
     font-weight: bold;
 }
-h1{
+h1
+{
     color: black;
     font-size: 80px;
 }
 
-.Menu1 {
+.Menu1 
+{
   display: flex;
   flex-wrap: direction:row;
   gap: 26px;
   justify-content: center;
-  margin: 32px auto 0;
-  max-width: 1318px;
+  margin: 32px ;
+  
 }
-.Menu {
+.Menu 
+{
   background: rgba(197, 186, 192, 0.96);
   color: #1f1d24;
   width: 280px;
@@ -243,9 +256,7 @@ h1{
   border: 2px solid rgb(225, 213, 225);
   border-radius: 18px;
   text-align: center;
-  box-shadow: 0 14px 26px rgba(0, 0, 0, 0.32);
-  transition: transform 180ms ease, box-shadow 180ms ease;
-
+  
 
 }
 .Menu img
@@ -253,7 +264,8 @@ h1{
     width:100%;
     height:150px;
 }
-footer {
+footer 
+{
     background-color: beige;
     color: #7009d0;
     text-align: center;
@@ -304,12 +316,12 @@ body
     margin: 0;
     background-image: url(Background.jpg);
     background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    background-position: center;  
 
 }
 
-header{
+header
+{
     background-color: beige;
     padding: 20px;
     width: 40%;
@@ -321,26 +333,30 @@ header{
     justify-content: space-around;
 }
 
-header a {
+header a 
+{
     color: rgb(14, 14, 14);
     font-family: "Times New Roman";
     font-size: 20px;
     font-weight: bold;
 }
-h1{
+h1
+{
     color: black;
     font-size: 80px;
 }
 
-.Admin {
+.Admin 
+{
   display: flex;
   flex-wrap: direction:row;
   gap: 26px;
   justify-content: center;
-  margin: 32px auto 0;
-  max-width: 1318px;
+  margin: 32px;
+  
 }
-.Admin1 {
+.Admin1 
+{
   background: rgba(197, 186, 192, 0.96);
   color: #1f1d24;
   width: 280px;
@@ -348,17 +364,16 @@ h1{
   border: 2px solid rgb(225, 213, 225);
   border-radius: 18px;
   text-align: center;
-  box-shadow: 0 14px 26px rgba(0, 0, 0, 0.32);
-  transition: transform 180ms ease, box-shadow 180ms ease;
-
+ 
 
 }
 .Admin1 img
 {
-    width:100%;
-    height:170px;
+    width:100%
+    height:250px;
 }
-footer {
+footer 
+{
     background-color: beige;
     color: #7009d0;
     text-align: center;
@@ -406,12 +421,11 @@ body
     background-image: url("background.jpg");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
-
     font-family: Arial, sans-serif;
     color: white;
 }
-header{
+header
+{
     background-color: beige;
     padding: 20px;
     width: 40%;
@@ -423,7 +437,8 @@ header{
     justify-content: space-around;
 }
 
-header a {
+header a 
+{
     color: rgb(14, 14, 14);
     font-family: "Times New Roman";
     font-size: 20px;
@@ -470,11 +485,10 @@ footer {
 
 ## OUTPUT:
 
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-6.png)
-![alt text](image-7.png)
-
+![alt text](image-8.png)
+![alt text](image-9.png)
+![alt text](image-10.png)
+![alt text](image-11.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
